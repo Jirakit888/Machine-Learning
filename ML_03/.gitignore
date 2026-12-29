@@ -1,0 +1,13 @@
+# Dataset files
+mitbih_train.csv
+mitbih_test.csv
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# Model files
+*.pkl
